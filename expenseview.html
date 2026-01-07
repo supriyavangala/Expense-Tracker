@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>View Expenses</title>
+    <link rel="stylesheet" href="expenseview.css" />
+    <!-- Bootstrap CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="logo">Expense Tracker</div>
+      <ul class="nav-links">
+        <li><a href="expensetracker.html">Home</a></li>
+        <li><a href="tracker.html">Add Expense</a></li>
+        <li><a href="expenseview.html" class="active">View Expense</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </nav>
+    <!-- VIEW EXPENSES SECTION -->
+    <section class="view-section">
+      <h1>Expense Details</h1>
+
+      <!-- TABLE OF EXPENSES -->
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Category</th>
+              <th>Description</th>
+              <th>Amount (₹)</th>
+              <th>Payment Mode</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>2025-01-10</td>
+              <td>Food</td>
+              <td>Lunch at Restaurant</td>
+              <td>350</td>
+              <td>UPI</td>
+            </tr>
+
+            <tr>
+              <td>2025-01-09</td>
+              <td>Transport</td>
+              <td>Auto Fare</td>
+              <td>120</td>
+              <td>Cash</td>
+            </tr>
+
+            <tr>
+              <td>2025-01-08</td>
+              <td>Shopping</td>
+              <td>Groceries</td>
+              <td>780</td>
+              <td>Card</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- PIE CHART SECTION -->
+      <div class="chart-container mt-5">
+        <h2>Expense Distribution</h2>
+        <div class="pie-chart"></div>
+
+        <!-- Legend -->
+        <div class="d-flex justify-content-center mt-3">
+          <div class="me-4">
+            <span class="legend-box food"></span> Food (350)
+          </div>
+          <div class="me-4">
+            <span class="legend-box transport"></span> Transport (120)
+          </div>
+          <div><span class="legend-box shopping"></span> Shopping (780)</div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

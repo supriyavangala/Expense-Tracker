@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="expensetracker.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <div class="container-fluid">
+        <img
+          src="https://cdn-icons-png.freepik.com/512/10758/10758868.png"
+          alt=""
+          width="35px"
+        />
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tracker.html">Add Expense</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="expenseview.html">View Expense</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="categories.html">Categories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+          </ul>
+        </div>
+        <a class="btn btn-sm mx-2" href="expenseloginpage.html">Login</a>
+        <a class="btn btn-sm" href="expenseregisterpage.html">Sign Up</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-container">
+        <h1 class="hero-h1">Your Personal Finance Manager</h1>
+        <p class="hero-p">
+          Track expenses, set budgets, and manage your money smarter.
+        </p>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-5">
+      <div class="container text-center">
+        <h2 class="section-title">Your Finances at a Glance</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="feature-card">
+              <h5>Accounts with Automatic Sync</h5>
+              <p>
+                Connect your accounts and keep everything updated automatically.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-card">
+              <h5>Create Budgets and Stick to Them</h5>
+              <p>Set spending limits and track progress in real-time.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-card">
+              <h5>Expense Tracking</h5>
+              <p>
+                Categorize spending with unlimited custom categories and
+                subcategories.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Easy Import -->
+    <section class="py-5 bg-light">
+      <div class="container text-center">
+        <h2 class="section-title">Easy Import</h2>
+        <p>
+          Coming from another app? Easily import your data as a CSV file on the
+          web app.
+        </p>
+      </div>
+    </section>
+
+    <!-- Fast Budget Web -->
+    <section class="py-5">
+      <div class="container text-center">
+        <h2 class="section-title">Fast Budget Web</h2>
+        <p>
+          Dive deeper into your finances on larger screens with our powerful web
+          app.
+        </p>
+        <img
+          src="./webapp.png"
+          class="img-fluid"
+          width="50%"
+          height="50%"
+          alt="Web App Screenshot"
+        />
+      </div>
+    </section>
+
+    <!-- Bank Sync -->
+    <section class="py-5 bg-light">
+      <div class="container text-center">
+        <h2 class="section-title">Bank Sync</h2>
+        <p>
+          Download automatically your transactions from your bank account: Check
+          if your bank is supported.
+        </p>
+        <img
+          src="./bankapp.png"
+          class="img-fluid"
+          width="50%"
+          height="50%"
+          alt="Bank Sync"
+        />
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing">
+      <div class="container text-center">
+        <h2 class="section-title">Pricing Plans</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">No Plan</h5>
+                <p class="card-text">Data saved only on your device.</p>
+                <p class="fw-bold">Free</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">Premium</h5>
+                <p class="card-text">Data saved online, web app access.</p>
+                <p class="fw-bold">₹2,108 / Year</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title">Ultra</h5>
+                <p class="card-text">
+                  Data saved online, web app access, bank sync.
+                </p>
+                <p class="fw-bold">₹3,162 / Year</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5">
+      <div class="container text-center">
+        <h2 class="section-title">Contact Us</h2>
+        <p>
+          If you have any questions, contact our customer support by email at
+          <strong>support.web@expensetracker.it</strong>
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2015-2025 AppFer S.R.L. - All rights reserved</p>
+      <a href="#">Terms of Service</a> |
+      <a href="#">Privacy Policy</a>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

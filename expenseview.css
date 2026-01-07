@@ -1,0 +1,141 @@
+/* RESET */
+* {
+  margin: auto;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  background: #0a3d62;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffe66d;
+}
+
+/* VIEW EXPENSES SECTION */
+.view-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.view-section h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* TABLE */
+.table-container {
+  width: 90%;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #0a3d62;
+  color: white;
+}
+
+thead th {
+  padding: 12px;
+  font-size: 16px;
+}
+
+tbody tr {
+  border-bottom: 1px solid #ddd;
+}
+
+tbody td {
+  padding: 12px;
+  font-size: 15px;
+  color: #333;
+}
+
+tbody tr:hover {
+  background: #f1f1f1;
+}
+/* Chart Container */
+.chart-container {
+  width: 60%;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Pie Chart using conic-gradient */
+.pie-chart {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  margin: auto;
+  background: conic-gradient(
+    #ff6b6b 0deg 90deg,       /* Food */
+    #1dd1a1 90deg 120deg,     /* Transport */
+    #54a0ff 120deg 360deg     /* Shopping */
+  );
+}
+
+/* Legend */
+.legend-box {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  margin-right: 6px;
+  border-radius: 3px;
+}
+
+.legend-box.food {
+  background: #ff6b6b;
+}
+.legend-box.transport {
+  background: #1dd1a1;
+}
+.legend-box.shopping {
+  background: #54a0ff;
+}

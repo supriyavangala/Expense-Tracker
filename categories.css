@@ -1,0 +1,92 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  background: #0a3d62;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffe66d;
+}
+
+/* CATEGORY SECTION */
+.category-section {
+  padding: 40px;
+  text-align: center;
+}
+
+.category-section h1 {
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 28px;
+}
+
+/* CATEGORY CARD GRID */
+.category-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  padding: 0 40px;
+}
+
+/* CARD STYLE */
+.category-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 16px rgba(0,0,0,0.2);
+}
+
+.category-card h2 {
+  color: #0a3d62;
+  margin-bottom: 8px;
+}
+
+.category-card p {
+  color: #555;
+  font-size: 15px;
+}
